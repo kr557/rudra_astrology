@@ -11,7 +11,8 @@
   --divider-color: #ffffff26;
   --dark-divider-color: #e9e9e9;
   --error-color: rgb(230, 87, 87);
-  --default-font: var(--font-fira), 'Fira Sans Condensed', sans-serif;
+  --default-font: var(--font-fira), var(--font-gujarati), var(--font-devanagari),
+    sans-serif;
   --bg-transform: #000000a1;
 }
 

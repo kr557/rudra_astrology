@@ -56,13 +56,15 @@ function reveal() {
 /** Headings that animate in letter by letter. */
 function headings() {
   all(".text-anime-style-2").forEach((el) => {
-    const { chars } = new SplitText(el, { type: "chars,words" });
-    gsap.from(chars, {
+    // Hindi and Gujarati letters join together, so those animate word by word.
+    const indic = /[\u0900-\u0aff]/.test(el.textContent ?? "");
+    const split = new SplitText(el, { type: indic ? "words" : "chars,words" });
+    gsap.from(indic ? split.words : split.chars, {
       duration: 1,
       delay: 0.1,
       x: 20,
       autoAlpha: 0,
-      stagger: 0.03,
+      stagger: indic ? 0.1 : 0.03,
       ease: "power2.out",
       scrollTrigger: { trigger: el, start: "top 85%" },
     });

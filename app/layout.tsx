@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Fira_Sans_Condensed } from "next/font/google";
+import { Fira_Sans_Condensed, Noto_Sans_Devanagari, Noto_Sans_Gujarati } from "next/font/google";
 
 // Order matters: custom.css overrides everything above it.
 import "@/styles/bootstrap.min.css";
@@ -29,6 +29,19 @@ const fira = Fira_Sans_Condensed({
   display: "swap",
 });
 
+const gujarati = Noto_Sans_Gujarati({
+  subsets: ["gujarati"],
+  variable: "--font-gujarati",
+  display: "swap",
+});
+
+const devanagari = Noto_Sans_Devanagari({
+  subsets: ["devanagari"],
+  variable: "--font-devanagari",
+  display: "swap",
+  preload: false,
+});
+
 export const metadata: Metadata = {
   title: { default: site.name, template: `%s | ${site.name}` },
   description: site.description,
@@ -37,7 +50,11 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={fira.variable} data-scroll-behavior="smooth">
+    <html
+      lang="gu"
+      className={`${fira.variable} ${gujarati.variable} ${devanagari.variable}`}
+      data-scroll-behavior="smooth"
+    >
       <body>
         <Preloader />
         <Header />
