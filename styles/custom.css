@@ -11,7 +11,7 @@
   --divider-color: #ffffff26;
   --dark-divider-color: #e9e9e9;
   --error-color: rgb(230, 87, 87);
-  --default-font: 'Fira Sans Condensed', sans-serif;
+  --default-font: var(--font-fira), 'Fira Sans Condensed', sans-serif;
   --bg-transform: #000000a1;
 }
 
@@ -181,7 +181,7 @@ body {
   height: 40px;
   border-radius: 50%;
   background-color: var(--white-color);
-  background-image: url('../images/arrow-orange.svg');
+  background-image: url('/images/arrow-orange.svg');
   background-repeat: no-repeat;
   background-position: center center;
   background-size: 12px auto;
@@ -224,7 +224,7 @@ body {
 
 .btn-default.btn-highlighted:before {
   background-color: var(--accent-color);
-  background-image: url('../images/arrow-white.svg');
+  background-image: url('/images/arrow-white.svg');
 }
 
 .btn-default.btn-highlighted::after {
@@ -362,7 +362,7 @@ body {
   position: absolute;
   top: 0;
   left: 0;
-  background: url('../images/icon-sub-heading.svg') no-repeat;
+  background: url('/images/icon-sub-heading.svg') no-repeat;
   background-position: left center;
   background-size: cover;
   width: 18px;
@@ -679,7 +679,7 @@ header.main-header .header-sticky.active {
 
 .hero {
   position: relative;
-  background: var(--primary-color) url('../images/hero-bg.jpg') no-repeat;
+  background: var(--primary-color) url('/images/hero-bg.jpg') no-repeat;
   background-position: center center;
   background-size: cover;
   min-height: 100vh;
@@ -1757,7 +1757,7 @@ header.main-header .header-sticky.active {
 /************************************/
 
 .verse-church {
-  background: var(--secondary-color) url('../images/verse-church-bg.png')
+  background: var(--secondary-color) url('/images/verse-church-bg.png')
     no-repeat;
   background-position: right center;
   background-size: contain;
@@ -1782,7 +1782,7 @@ header.main-header .header-sticky.active {
   bottom: 0;
   right: 50%;
   transform: translateX(50%);
-  background: url('../images/arrow-move-orange-.svg') no-repeat;
+  background: url('/images/arrow-move-orange-.svg') no-repeat;
   background-position: right center;
   background-size: auto;
   width: 135px;
@@ -1829,7 +1829,7 @@ header.main-header .header-sticky.active {
   bottom: 0;
   left: 0;
   transform: translate(-50%, 50%);
-  background: url('../images/arrow-move-white-.svg') no-repeat;
+  background: url('/images/arrow-move-white-.svg') no-repeat;
   background-position: left center;
   background-size: auto;
   width: 130px;
@@ -1946,7 +1946,7 @@ header.main-header .header-sticky.active {
 /************************************/
 
 .donate-now {
-  background: url('../images/donate-now-bg.jpg') no-repeat;
+  background: url('/images/donate-now-bg.jpg') no-repeat;
   background-position: center center;
   background-size: cover;
   padding: 100px 0;
@@ -2161,7 +2161,7 @@ header.main-header .header-sticky.active {
   top: -4px;
   right: 0;
   bottom: 0;
-  background-image: url('../images/arrow-white.svg');
+  background-image: url('/images/arrow-white.svg');
   background-repeat: no-repeat;
   background-position: center center;
   background-size: 12px auto;
@@ -2187,7 +2187,7 @@ header.main-header .header-sticky.active {
 
 .subscribe-newsletter {
   position: relative;
-  background: url('../images/subscribe-newsletter-bg.jpg') no-repeat;
+  background: url('/images/subscribe-newsletter-bg.jpg') no-repeat;
   background-position: center center;
   background-size: cover;
   padding: 100px 0;
@@ -2430,7 +2430,7 @@ header.main-header .header-sticky.active {
 
 .page-header {
   position: relative;
-  background: url('../images/page-header-bg.jpg') no-repeat;
+  background: url('/images/page-header-bg.jpg') no-repeat;
   background-position: center center;
   background-size: cover;
   padding: 190px 0 100px;
@@ -2922,7 +2922,7 @@ header.main-header .header-sticky.active {
   bottom: 0;
   left: 0;
   right: 0;
-  background: url('../images/arrow-white.svg') no-repeat center center;
+  background: url('/images/arrow-white.svg') no-repeat center center;
   background-size: 14px auto;
   transform: rotate(45deg);
   display: flex;
@@ -2997,7 +2997,7 @@ header.main-header .header-sticky.active {
   bottom: 0;
   left: 0;
   right: 0;
-  background: url('../images/arrow-white.svg') no-repeat center center;
+  background: url('/images/arrow-white.svg') no-repeat center center;
   background-size: 14px auto;
   transform: rotate(45deg);
   display: flex;
@@ -3149,7 +3149,7 @@ header.main-header .header-sticky.active {
   top: 50%;
   right: 0px;
   transform: translate(0px, -50%);
-  background-image: url('../images/arrow-orange.svg');
+  background-image: url('/images/arrow-orange.svg');
   background-repeat: no-repeat;
   background-position: center center;
   background-size: 12px auto;
@@ -3164,7 +3164,7 @@ header.main-header .header-sticky.active {
 
 .sidebar-cta-box {
   position: relative;
-  background: var(--accent-color) url('../images/sidebar-cta-bg-1.svg')
+  background: var(--accent-color) url('/images/sidebar-cta-bg-1.svg')
     no-repeat;
   background-position: top left;
   background-size: auto;
@@ -3178,7 +3178,7 @@ header.main-header .header-sticky.active {
   position: absolute;
   bottom: 0;
   right: 0;
-  background: url('../images/sidebar-cta-bg-2.svg') no-repeat;
+  background: url('/images/sidebar-cta-bg-2.svg') no-repeat;
   background-position: bottom right;
   background-size: auto;
   width: 100%;
@@ -3388,7 +3388,7 @@ header.main-header .header-sticky.active {
 }
 
 .post-entry blockquote {
-  background: var(--secondary-color) url(../images/icon-blockquote.svg)
+  background: var(--secondary-color) url(/images/icon-blockquote.svg)
     no-repeat 35px 40px;
   background-size: 45px;
   border-radius: 0 0 50px 0;
@@ -3811,7 +3811,7 @@ header.main-header .header-sticky.active {
   top: -4px;
   right: 0;
   bottom: 0;
-  background-image: url(../images/arrow-white.svg);
+  background-image: url(/images/arrow-white.svg);
   background-repeat: no-repeat;
   background-position: center center;
   background-size: 12px auto;
@@ -5154,7 +5154,7 @@ header.main-header .header-sticky.active {
   }
 
   .post-entry blockquote {
-    background: var(--secondary-color) url('../images/icon-blockquote.svg')
+    background: var(--secondary-color) url('/images/icon-blockquote.svg')
       no-repeat 30px 35px;
     background-size: 45px;
     padding: 25px 25px 25px 90px;
@@ -5824,7 +5824,7 @@ header.main-header .header-sticky.active {
   }
 
   .post-entry blockquote {
-    background: var(--secondary-color) url(../images/icon-blockquote.svg)
+    background: var(--secondary-color) url(/images/icon-blockquote.svg)
       no-repeat 20px 20px;
     background-size: 35px;
     padding: 55px 20px 20px 20px;

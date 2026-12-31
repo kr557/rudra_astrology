@@ -1,0 +1,20 @@
+/* Additions needed by the Next.js version of the site. */
+
+/* next/image sets width/height attributes; keep the natural ratio unless a
+   rule in custom.css says otherwise (:where has zero specificity). */
+:where(img[data-nimg]) {
+  height: auto;
+}
+
+.preloader {
+  transition: opacity 0.6s, visibility 0.6s;
+}
+
+.preloader.loaded {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.form-status:empty {
+  display: none;
+}
